@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input {
+    margin: 5px 0;
+    padding: 8px;
+}
+
+label {
+    margin: 5px 0;
+}
+
+#message {
+    margin-top: 10px;
+    color: red;
+}
+
+.deleteBtn {
+    background: red;
+    color: white;
+}
+
+.editBtn {
+    background: orange;
+    color: white;
+}

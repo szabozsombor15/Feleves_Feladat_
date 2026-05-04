@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Taxi Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Taxi Register</h1>
+
+<button id="loadBtn">Autók betöltése</button>
+
+<ul id="carList"></ul>
+
+<h2>Autó hozzáadása / szerkesztése</h2>
+
+<form id="carForm">
+
+    <label for="brand">Márka</label>
+    <input type="text" id="brand" placeholder="pl. Toyota" required>
+
+    <label for="model">Modell</label>
+    <input type="text" id="model" placeholder="pl. Aygo" required>
+
+    <label for="fuelUse">Fogyasztás (L/100km)</label>
+    <input type="number" id="fuelUse" step="any" min="0" required>
+
+    <label for="owner">Tulajdonos</label>
+    <input type="text" id="owner" placeholder="pl. John Smith" required>
+
+    <label for="dayOfCommission">Forgalomba helyezés</label>
+    <input type="date" id="dayOfCommission" required>
+
+    <label for="electric">
+        Elektromos autó
+        <input type="checkbox" id="electric">
+    </label>
+
+    <button type="submit">Mentés</button>
+
+</form>
+
+<p id="message"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
